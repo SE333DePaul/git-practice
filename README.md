@@ -1,6 +1,3 @@
----
-maintainer: JKrag
----
 # Git Katas
 
 ## Quick Start
