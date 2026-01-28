@@ -19,8 +19,7 @@ Feel free to use these exercises, that's why they're public!
 
 ## Suggested Learning Path
 
-If you are coming to this repository for some basic Git knowledge, we recommend going through the exercises in the following order.
-This is the order that Jan Krag at Praqma teaches Git and might change over time. There are more exercises than this, but these should take you through
+If you are coming to this repository for some basic Git knowledge, we recommend going through the exercises in the following order. There are more exercises than this, but these should take you through
 everything you need to be able to use Git effectively in your day to day life.
 
 - [Basic Commits](./basic-commits/README.md)
